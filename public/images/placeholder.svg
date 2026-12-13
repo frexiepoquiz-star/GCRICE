@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Temporary placeholder: photo to be added">
+  <rect width="400" height="300" fill="#efe4c8"/>
+  <path d="M110 150h180a90 90 0 0 1-180 0z" fill="#1e4d38"/>
+  <path d="M120 150c10-38 40-52 80-52s70 14 80 52z" fill="#fbf6e9"/>
+  <g fill="#fffdf7" stroke="#d9c691" stroke-width="1.5">
+    <ellipse cx="160" cy="132" rx="9" ry="4" transform="rotate(-20 160 132)"/>
+    <ellipse cx="190" cy="118" rx="9" ry="4" transform="rotate(15 190 118)"/>
+    <ellipse cx="222" cy="126" rx="9" ry="4" transform="rotate(-8 222 126)"/>
+    <ellipse cx="250" cy="138" rx="9" ry="4" transform="rotate(25 250 138)"/>
+    <ellipse cx="205" cy="144" rx="9" ry="4" transform="rotate(5 205 144)"/>
+  </g>
+  <text x="200" y="262" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#6b5a2c">Photo to be added</text>
+</svg>
